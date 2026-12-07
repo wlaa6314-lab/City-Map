@@ -1,0 +1,8 @@
+Cairo Alexandria 220
+Cairo Mansoura 125
+Mansoura Damietta 70
+Cairo Suez 130
+Alexandria Tanta 120
+Tanta Mansoura 60
+Suez Ismailia 90
+Ismailia Mansoura 140
